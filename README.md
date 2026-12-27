@@ -3,9 +3,12 @@
 **A Reserve-Standard DeFi Framework with Floor-Price Leverage.**
 *Zero Liquidation. 100% USDT Yield. Immutable Rules.*
 
-## 🔬 Academic Credentials
-* **Zenodo DOI:** [10.5281/zenodo.23736484](https://doi.org/10.5281/zenodo.23736484)
-* **ORCID:** 0009-0000-8610-5206
+## 🎓 Academic Credentials
+- **Zenodo DOI — Paper I:** [10.5281/zenodo.23736484](https://doi.org/10.5281/zenodo.23736484)
+- **Zenodo DOI — Paper II:** [10.5281/zenodo.25059433](https://doi.org/10.5281/zenodo.25059433)
+- **Zenodo DOI — RRS Amendment 1:** [10.5281/zenodo.25632544](https://doi.org/10.5281/zenodo.25632544)
+- **ORCID:** [0009-0000-8610-5206](https://orcid.org/0009-0000-8610-5206)
+
 
 ---
 
