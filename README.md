@@ -9,6 +9,15 @@
 - **Zenodo DOI — RRS Amendment 1:** [10.5281/zenodo.25632544](https://doi.org/10.5281/zenodo.25632544)
 - **ORCID:** [0009-0000-8610-5206](https://orcid.org/0009-0000-8610-5206)
 
+##On-chain deployments (Base, chainId 8453)**
+- RSVGenesisNFT (400, SBT): 0xb9961f555465282f29943C638276F3D4daecB088 — verified
+- RSVGenesisPartner (30, SBT): 0x811fdC4f8458E3D08F0Dd59C1109c9Fd6F17A64F — verified
+- RSV Treasury (Safe, 2/3): 0xD5E271383C8d185f71e51F8F2aE12a9f42101508
+
+##Testnet (Base Sepolia, chainId 84532)**
+- RSVVesting: 0x5D89d7345e1CAfcCE0F15e93ca8be90845323a47 — source only (not verified on explorer), cliff 60 / duration 600 rehearsal
+- MockRSV: 0x546089ff9F8B7bB9025A6530f5ceEb226E53Eb38
+
 
 ---
 
